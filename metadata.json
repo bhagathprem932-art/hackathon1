@@ -1,0 +1,7 @@
+{
+  "name": "Campus Lost & Found",
+  "description": "A modern, secure platform for university students and faculty to report and recover lost items using AI-powered assistance and campus-exclusive access.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
